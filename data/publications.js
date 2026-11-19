@@ -21,7 +21,7 @@ window.PUBLICATIONS = [
     authors: "Junhyuk Park, Hyo-Beom Ahn",
     venue: "Proceedings of the KISM 2026 Fall Conference",
     kind: "conference", scope: "Domestic",
-    role: "first", status: "Accepted", best: false,
+    role: "first", status: "Published", best: true,
     url: "",
     index: []
   },
@@ -32,7 +32,7 @@ window.PUBLICATIONS = [
     authors: "Jaehee Lee, Junhyuk Park, Haneul Jo, Hyo-Beom Ahn",
     venue: "Proceedings of the KISM 2026 Fall Conference",
     kind: "conference", scope: "Domestic",
-    role: "co", status: "Accepted", best: false,
+    role: "co", status: "Published", best: false,
     url: "",
     index: []
   },
@@ -43,7 +43,7 @@ window.PUBLICATIONS = [
     authors: "Haneul Jo, Junhyuk Park, Jaehee Lee, Wan-Bok Lee, Hyo-Beom Ahn",
     venue: "Proceedings of the KISM 2026 Fall Conference",
     kind: "conference", scope: "Domestic",
-    role: "co", status: "Accepted", best: false,
+    role: "co", status: "Published", best: false,
     url: "",
     index: []
   },
